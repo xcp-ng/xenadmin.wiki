@@ -29,3 +29,15 @@ Build with CI (Jenkins) [work in progress]
 You need:
 * Jenkins with some plugins: Pipline,...
 * Buildnode (Windows) with installed Cygwin (https://cygwin.com/install.html)
+
+Build with buildscripts [work in progress]
+==========================================
+
+You need:
+* Windows
+* Visual Studio
+* Cygwin (https://cygwin.com/install.html)
+
+Start (Example):
+# BUILD_NUMBER=1 /mk/xenadmin-build.sh
+
