@@ -37,7 +37,8 @@ Build with buildscripts [work in progress]
 * Windows
 * Visual Studio
 * Cygwin (https://cygwin.com/install.html) base install + Pakets: unzip, patch
-* wix 3.10.4 (https://github.com/wixtoolset/wix3/releases/download/wix3104rtm/wix310-debug.zip), put in folder ..\scratch
+* wix 3.10.4-debug (https://github.com/wixtoolset/wix3/releases/download/wix3104rtm/wix310-debug.zip), put in folder ..\scratch
+* wix 3.10.4-binaries (https://github.com/wixtoolset/wix3/releases/download/wix3104rtm/wix310-binaries.zip), put in folder ..\scratch
 
 ### Startscript
 `BUILD_NUMBER=1 mk/xenadmin-build.sh`
