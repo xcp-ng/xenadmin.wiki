@@ -1,2 +1,15 @@
-# Getting organized
-* What are our first steps? Enable Issues for the Repo? (just enabled it now)
+# Getting started
+* Remove Citrix Branding and Trademarks
+* Figure out, how to build the installer package
+Goal: Distributable "XenCenter" for the next XCP-ng release
+
+# Mid Term
+* Keep in sync with https://github.com/xenserver/xenadmin
+* Find a new name for "XenCenter"
+* Artwork
+* Set up an automated buildsystem
+
+# Long Term
+* Fix bugs and report back to https://github.com/xenserver/xenadmin
+* Add cool features
+* Safety ;-)
