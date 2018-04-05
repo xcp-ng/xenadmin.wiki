@@ -40,6 +40,7 @@ Build with buildscripts [work in progress]
 
 ### Prepare build environment
 * start configure.cmd from root folder
+* add cygwin path (C:\cygwin64\bin) to windows PATH variable
 
 ### Startscript
 `BUILD_NUMBER=1 mk/xenadmin-build.sh`
