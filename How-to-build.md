@@ -36,7 +36,7 @@ Build with buildscripts [work in progress]
 ### You need
 * Windows
 * Visual Studio
-* Cygwin (https://cygwin.com/install.html)
+* Cygwin (https://cygwin.com/install.html) base install + unzip
 
 ### Startscript
 `BUILD_NUMBER=1 mk/xenadmin-build.sh`
