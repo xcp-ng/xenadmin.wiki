@@ -33,10 +33,21 @@ You need:
 Build with buildscripts [work in progress]
 ==========================================
 
-You need:
+### You need
 * Windows
 * Visual Studio
 * Cygwin (https://cygwin.com/install.html)
 
+### Startscript
 `BUILD_NUMBER=1 mk/xenadmin-build.sh`
+
+### Internal structure
+1. clean build folder
+2. branding (Branding/branding.sh, mk/re-branding.sh)
+3. build
+4. WIX (https://de.wikipedia.org/wiki/Windows_Installer_XML)
+5. build/sign installers (mk/build-installers.sh)
+6. ...do some ressource and validators stuff...
+7. prepare stuff for iso
+
 
