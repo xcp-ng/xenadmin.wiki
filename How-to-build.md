@@ -27,4 +27,5 @@ Build with CI (Jenkins) [work in progress]
 ==========================================
 
 You need:
-* Jenkins with some plugins: Pipline,
+* Jenkins with some plugins: Pipline,...
+* Buildnode (Windows) with installed Cygwin (https://cygwin.com/install.html)
