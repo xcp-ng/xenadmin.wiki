@@ -1,3 +1,6 @@
+Developer Build
+===============
+
 You need:
 
 * Visual Studio 2017 Community (C++, C#, NuGet)
@@ -19,3 +22,9 @@ These libraries are automatically added/resolved per NuGet:
 
 * nunit.framework.dll
 * Moq.dll
+
+Build with CI (Jenkins) [work in progress]
+==========================================
+
+You need:
+* Jenkins with some plugins: Pipline,
