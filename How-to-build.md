@@ -39,5 +39,5 @@ You need:
 * Cygwin (https://cygwin.com/install.html)
 
 Start (Example):
-# BUILD_NUMBER=1 /mk/xenadmin-build.sh
+`BUILD_NUMBER=1 /mk/xenadmin-build.sh`
 
