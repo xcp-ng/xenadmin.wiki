@@ -29,6 +29,7 @@ Build with CI (Jenkins) [work in progress]
 You need:
 * Jenkins with some plugins: Pipline,...
 * Buildnode (Windows) with installed Cygwin (https://cygwin.com/install.html)
+* Brandig git repo (like https://github.com/borzel/branding)
 
 Build with buildscripts [work in progress]
 ==========================================
@@ -37,6 +38,7 @@ Build with buildscripts [work in progress]
 * Windows
 * wix 3.10.4-debug (https://github.com/wixtoolset/wix3/releases/download/wix3104rtm/wix310-debug.zip), put in folder ..\scratch
 * wix 3.10.4-binaries (https://github.com/wixtoolset/wix3/releases/download/wix3104rtm/wix310-binaries.zip), put in folder ..\scratch
+* Brandig git repo (like https://github.com/borzel/branding)
 
 ### Prepare build environment
 * start configure.cmd from root folder
