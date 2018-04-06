@@ -49,7 +49,7 @@ Build with buildscripts [work in progress]
 
 ### Internal structure
 1. clean build folder
-2. branding (Branding/branding.sh, mk/re-branding.sh)
+2. branding (Branding/branding.sh, mk/re-branding.sh) - sets version numbers, product name and company name from branding repo
 3. build
 4. WIX (https://de.wikipedia.org/wiki/Windows_Installer_XML)
 5. build/sign installers (mk/build-installers.sh)
