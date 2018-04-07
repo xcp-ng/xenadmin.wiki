@@ -14,7 +14,7 @@ You need:
 Build .Net Packages
 ===================
 
-1.) do some changes in build.sh
+1.) do some changes in `build.sh`
 
 * Line 187: add /property:SignAssembly=false
 * Line 190: change to VS2013="/toolsversion:14.0"
@@ -25,19 +25,19 @@ Build .Net Packages
 
 2.) Open cygwin-Konsole
 
-3.) cd to dotnet-packages root folder
+3.) `cd dotnet-packages` (root folder)
 
-4.) run `./build.sh`
+4.) `./build.sh`
 
-5.) The libraries should now be in _build\output
+5.) The libraries should now be in `_build\output`
 
 
 Build "XenCenter"
 =================
 
-1.) Copy content of dotnet-packages\_build\output to xenadmin\packages
+1.) Copy content of `dotnet-packages\_build\output\dotnet46` to `xenadmin\packages`
 
-2.) Open XenAdmin.sln
+2.) Open `XenAdmin.sln`
 
 ***
  [work in progress]
