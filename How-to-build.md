@@ -9,7 +9,7 @@ You need:
 * Source of dotnet-packages (https://github.com/borzel/dotnet-packages)
 * Visual Studio Community 2017
 * Cygwin
-* Add MSBuild-Path from Visual Community Studio 2017 (C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin) to PATH-Variable
+* Add MSBuild-Path from Visual Community Studio 2017 `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin` to PATH-Variable
 
 Build .Net Packages
 ===================
