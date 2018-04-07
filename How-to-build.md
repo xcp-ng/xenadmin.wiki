@@ -31,9 +31,20 @@ Build .Net Packages
 
 5.) The libraries should now be in _build\output
 
+
+Build "XenCenter"
+=================
+
+1.) Copy content of dotnet-packages\_build\output to xenadmin\packages
+
+2.) Open XenAdmin.sln
+
 ***
  [work in progress]
 ***
+
+3.) 
+
 
 
 (Only for testing purposes) you also need NUnit libraries which can be obtained from http://www.nunit.org:
