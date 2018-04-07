@@ -23,8 +23,13 @@ Build .Net Packages
 * Line 209: remove pdb
 * Line 221: remove pdb
 
-2.) Open cygwin-Konsole, run build.sh
-3.) The libraries should now be in _build\output
+2.) Open cygwin-Konsole
+
+3.) cd to dotnet-packages root folder
+
+4.) run `./build.sh`
+
+5.) The libraries should now be in _build\output
 
 ***
  [work in progress]
