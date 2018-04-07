@@ -5,15 +5,31 @@ Developer Build
 
 You need:
 
-* source of this repository
-* source of dotnet-packages (https://github.com/borzel/dotnet-packages)
+* Source of this repository
+* Source of dotnet-packages (https://github.com/borzel/dotnet-packages)
+* Visual Studio Community 2017
+* Cygwin
+* Add MSBuild-Path from Visual Community Studio 2017 (C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin) to PATH-Variable
 
+Build .Net Packages
+===================
+
+1.) do some changes in build.sh
+
+* Line 187: add /property:SignAssembly=false
+* Line 190: change to VS2013="/toolsversion:14.0"
+* Line 192: change to VS2013_CPP="/property:PlatformToolset=v141"
+* Line 194 and 195: add /t:xmlrpc
+* Line 209: remove pdb
+* Line 221: remove pdb
+
+2.) Open cygwin-Konsole, run build.sh
+3.) The libraries should now be in _build\output
 
 ***
  [work in progress]
 ***
 
-* Visual Studio 2017 Community (C++, C#, NuGet)
 
 (Only for testing purposes) you also need NUnit libraries which can be obtained from http://www.nunit.org:
 
