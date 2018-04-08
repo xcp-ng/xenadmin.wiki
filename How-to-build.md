@@ -14,22 +14,13 @@ You need:
 Build .Net Packages
 ===================
 
-1.) do some changes in `build.sh`
+1.) Open cygwin-Konsole
 
-* Line 187: add /property:SignAssembly=false
-* Line 190: change to VS2013="/toolsversion:14.0"
-* Line 192: change to VS2013_CPP="/property:PlatformToolset=v141"
-* Line 194 and 195: add /t:xmlrpc
-* Line 209: remove pdb
-* Line 221: remove pdb
+2.) `cd dotnet-packages` (root folder)
 
-2.) Open cygwin-Konsole
+3.) `./build.sh`
 
-3.) `cd dotnet-packages` (root folder)
-
-4.) `./build.sh`
-
-5.) The libraries should now be in `_build\output`
+4.) The libraries should now be in `_build\output`
 
 
 Build "XenCenter"
