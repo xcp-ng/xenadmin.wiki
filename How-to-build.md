@@ -11,8 +11,8 @@ You need:
 * Cygwin
 * Add MSBuild-Path from Visual Community Studio 2017 `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin` to PATH-Variable
 
-Build .Net Packages
-===================
+Build dotnet-packages
+=====================
 
 1.) Open cygwin-Konsole
 
