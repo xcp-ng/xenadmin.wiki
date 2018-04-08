@@ -57,8 +57,8 @@ Build with CI (Jenkins) [work in progress]
 
 You need:
 * Jenkins with some plugins: Pipline,...
-* Buildnode (Windows) with installed Cygwin (https://cygwin.com/install.html)
-* Brandig git repo (like https://github.com/borzel/branding)
+* Buildnode (same environment as described in Developer Build)
+* Jenkins Workspace path without spaces in pathname
 
 Build with buildscripts [work in progress]
 ==========================================
