@@ -1,7 +1,7 @@
 **The information presented here may be incorrect, so handle with care** :policeman: 
 
-Developer Build
-==================================
+# Developer Build
+
 
 You need:
 
@@ -9,10 +9,13 @@ You need:
 * Source of dotnet-packages (https://github.com/borzel/dotnet-packages)
 * Visual Studio Community 2017
 * Cygwin
-* Add MSBuild-Path from Visual Community Studio 2017 `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin` to PATH-Variable
 
-Build dotnet-packages
-=====================
+You should:
+
+* Add `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin` to PATH-Variable (buildscripts need to use MSBuild.exe from this path)
+
+### Build dotnet-packages (3rd Party Libraries)
+
 
 1.) Open cygwin-Konsole
 
@@ -23,20 +26,23 @@ Build dotnet-packages
 4.) The libraries should now be in `_build\output`
 
 
-Build "XenCenter"
-=================
+### Build
 
-1.) Copy content of `dotnet-packages\_build\output\dotnet46` to `xenadmin\packages`
+
+1.) Copy content of `dotnet-packages\_build\output\dotnet46` to `<path-to-repo>\packages`
+
+2.) (optional branding) Open cygwin-Konsole, execute `<path-to-repo>/branding-xcp-ng/brand-to-xcp-ng.sh`
 
 2.) Open `XenAdmin.sln`
 
+3.) Build and enjoy
+
+
+
+
 ***
- [work in progress]
+below work in progress
 ***
-
-3.) 
-
-
 
 (Only for testing purposes) you also need NUnit libraries which can be obtained from http://www.nunit.org:
 
