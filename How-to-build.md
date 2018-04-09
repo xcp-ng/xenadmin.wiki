@@ -6,9 +6,9 @@
 You need:
 
 * Source of this repository
-* Source of dotnet-packages (https://github.com/borzel/dotnet-packages)
-* Visual Studio Community 2017
-* Cygwin
+* Source of [dotnet-packages](https://github.com/borzel/dotnet-packages)
+* [Visual Studio Community 2017](https://www.visualstudio.com/de/downloads/)
+* [Cygwin](https://www.cygwin.com/) (with additional packages: unzip, patch)
 
 You should:
 
