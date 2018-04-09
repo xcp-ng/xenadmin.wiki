@@ -1,6 +1,6 @@
 # Getting started
 * Remove Citrix Branding and Trademarks ✔️ 
-* Figure out, how to build the installer package ([How-to-build](https://github.com/xcp-ng/xenadmin/wiki/How-to-build))
+* ~~Figure out, how to build the installer package ([How-to-build](https://github.com/xcp-ng/xenadmin/wiki/How-to-build))~~  Build own installer
 * Have a distributable "XenCenter" for the next XCP-ng release
 
 # Mid Term
