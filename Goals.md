@@ -6,7 +6,7 @@
 # Mid Term
 * Keep in sync with https://github.com/xenserver/xenadmin
 * Find a new name for "XenCenter"
-* Artwork
+* Artwork ✔️
 * Set up an automated buildsystem
 
 # Long Term
