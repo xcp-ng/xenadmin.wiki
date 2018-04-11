@@ -1,7 +1,7 @@
 Structure of repository
 =======================
 
-* upstream - copy of `xenserver/xenadmin/master`
+* upstream... - copy(s) of `xenserver/xenadmin/...`
 * first-experiments - our first wild steps
 * master - small fixes, typos, etc
 * feature-XXX - branches from master for bigger coding
