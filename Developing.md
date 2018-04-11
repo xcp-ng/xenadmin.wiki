@@ -6,7 +6,7 @@ Structure of repository
 * master - small fixes, typos, etc
 * feature-XXX - branches from master for bigger coding
 
-Citrix® Release Codenames
+Citrix® XenServer® Release Codenames
 ========================
 
 * https://www.thomas-krenn.com/de/wiki/Citrix_XenServer
