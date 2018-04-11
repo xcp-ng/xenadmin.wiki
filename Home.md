@@ -1,1 +1,1 @@
-Welcome to the xenadmin wiki!
+Welcome to the XCP-ng Console wiki!
