@@ -1,7 +1,4 @@
-**The information presented here may be incorrect, so handle with care** :policeman: 
-
 # Developer Build
-
 
 You need:
 
@@ -40,11 +37,9 @@ You should:
 3.) Build and enjoy
 
 
-
-
 ***
-below work in progress
-***
+**The information presented below may be incorrect, so handle with care** :policeman: 
+
 
 (Only for testing purposes) you also need NUnit libraries which can be obtained from http://www.nunit.org:
 
