@@ -1,0 +1,103 @@
+# Server Plugin example
+
+**!!! Work in progress! I have rewritten the scripts here without testing, so there might still be errors in this that I (or anybody else) can fix later !!!**
+
+This example python script will have two functions and will use a specified argument that can be submitted from the client.
+
+
+## The script
+
+Copy this python script "FcInfoScript" on each XCP-NG server as /etc/xapi.d/plugins/FcInfoScript 
+
+```
+#!/usr/bin/python
+
+# put this script on XCP or XenServer as: /etc/xapi.d/plugins/FcInfoScript
+
+import subprocess
+import XenAPIPlugin
+
+def FcInfo(session, arg_dict):
+    name = arg_dict['CustomPrefix']
+    #wwn = subprocess.check_output("systool -c fc_host -A port_name", shell=True).strip()
+    fc = subprocess.check_output("systool -c fc_host -v", shell=True).strip()
+    return "Custom prefix given as argument: " + CustomPrefix + " FcInfo: " + fc
+
+def HostGUIDs(session, arg_dict):
+    return repr(session.xenapi.host.get_all())
+
+if __name__ == "__main__":
+    XenAPIPlugin.dispatch(
+        {"FcInfo": FcInfo, "HostGUIDs": HostGUIDs}
+    )
+```
+
+make it executable with:
+```
+chmod +x /etc/xapi.d/plugins/FcInfoScript
+```
+
+## Using the script from a client
+
+### Call the plugin in the XCP-NG Console (c#)
+
+This is how you can get all host GUIDs as string in csharp code:
+```
+Dictionary<string, string> PluginArgs = new Dictionary<string, string> { { "CustomPrefix", "My custom prefix text" } };
+string PluginResult = String.Empty;
+try
+{
+    PluginResult = XenAPI.Host.call_plugin(host.Connection.Session, host.opaque_ref, "FcInfoScript", "HostGUIDs", PluginArgs);
+}
+catch(Exception ex)
+{
+    PluginResult = "[ERROR] " + ex.ToString();
+}
+```
+
+
+This is how you can get the fibre channel information as string in csharp code:
+```
+Dictionary<string, string> PluginArgs = new Dictionary<string, string> { { "CustomPrefix", "My other custom prefix text" } };
+string PluginResult = String.Empty;
+try
+{
+    PluginResult = XenAPI.Host.call_plugin(host.Connection.Session, host.opaque_ref, "FcInfoScript", "FcInfo", PluginArgs);
+}
+catch(Exception ex)
+{
+    PluginResult = "[ERROR] " + ex.ToString();
+}
+```
+
+
+### Call the plugin from Linux
+
+Put this python script "xentest.py" on any machine with python 
+
+```
+import sys
+import XenAPI
+
+script_file_name = sys.argv[0]
+session_pw = sys.argv[1]
+session = XenAPI.Session('https://localhost')
+session.login_with_password('root', session_pw)
+hosts = session.xenapi.host.get_all()
+host = hosts[0]
+host_name = session.xenapi.host.get_name_label(hosts[0])
+print host_name
+
+print session.xenapi.host.call_plugin(host, 'FcInfoScript', 'HostGUIDs', {'CustomPrefix' : 'My Hosts: '})
+print session.xenapi.host.call_plugin(host, 'FcInfoScript', 'FcInfo', {'CustomPrefix' : 'FC Info: '})
+```
+
+install the xenapi with the command:
+```
+pip install xenapi
+```
+
+Then you should be able to call the script with:
+```
+python xentest.py YOURXCPNGROOTPASSWORD
+```
