@@ -37,7 +37,7 @@ You should:
 3.) Build and enjoy
 
 
-### Run Tests (version 7.4.1+)
+### Run Tests (version 7.4.2+)
 
 You need:
 
