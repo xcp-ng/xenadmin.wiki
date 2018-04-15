@@ -34,7 +34,7 @@ You should:
 
 2.) (optional branding) Open cygwin-Konsole, execute
 
-    BUILD_NUBMER=1 <path-to-repo>/branding-xcp-ng/brand-to-xcp-ng.sh
+    BUILD_NUMBER=1 <path-to-repo>/branding-xcp-ng/brand-to-xcp-ng.sh
 
 2.) Open `XenAdmin.sln`
 
