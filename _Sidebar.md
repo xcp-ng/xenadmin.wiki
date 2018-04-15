@@ -1,3 +1,3 @@
-General
+#General
 * [[Home|Home]]
 * [[Compatibility|Compatibility]]
