@@ -12,7 +12,7 @@ You need:
 You should:
 
 * Add `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin` to PATH-Variable (buildscripts need to use MSBuild.exe from this path)
-* Add `C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Bin` to PATH-Variable (buildscripts need to use rc.exe and others from this path)
+* Add `C:\Program Files (x86)\Windows Kits\<VERSION>\bin\<ARCH>` to PATH-Variable (buildscripts need to use rc.exe and others from this path)
 
 ### Build dotnet-packages (3rd Party Libraries)
 
