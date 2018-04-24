@@ -53,28 +53,3 @@ You need:
 2.) go to test explorer window
 
 3.) run tests :-)
-
-
-***
-**The information presented below may be incorrect, so handle with care** :policeman: 
-
-
-Build with CI (Jenkins) [work in progress]
-==========================================
-
-You need:
-* Jenkins with some plugins: Pipline,...
-* Buildnode (same environment as described in Developer Build)
-* Jenkins Workspace path without spaces in pathname
-
-
-### Internal structure of original buildscript `mk\build.sh`
-1. clean build folder
-2. branding (Branding/branding.sh, mk/re-branding.sh) - sets version numbers, product name and company name from branding repo
-3. build
-4. WIX (https://de.wikipedia.org/wiki/Windows_Installer_XML)
-5. build/sign installers (mk/build-installers.sh)
-6. ...do some ressource and validators stuff...
-7. prepare stuff for iso
-
-
