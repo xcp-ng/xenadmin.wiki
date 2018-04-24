@@ -16,6 +16,6 @@ Please feel free to add your knowledge in the appropriate places!
 * Set up an automated buildsystem
 
 ### Long Term
-* Fix bugs and report back to https://github.com/xenserver/xenadmin
+* Fix bugs and report back to https://github.com/xenserver/xenadmin ✔️
 * Add cool features
 * Safety ;-)
