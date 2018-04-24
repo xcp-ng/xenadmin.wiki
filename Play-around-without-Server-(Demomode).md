@@ -3,7 +3,7 @@ You can can load the actual frozen state of any XCP-ng pool into XCP-ng Center. 
 
 ### Steps
 
-1.) get a copy of `/var/lib/xcp/state.db`
+1.) get a copy of `/var/lib/xcp/state.db` from your host/pool master
 
 2.) load it into XCP-ng Center:
 
