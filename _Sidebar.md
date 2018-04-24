@@ -5,6 +5,7 @@
 ### For developers
 * [[Developing and Contributing]]
 * [[Building]]
+* [[Play around without Server (Demomode)]]
 * [[Citrix® XenServer® Release Codenames]]
 
 ### How-To
