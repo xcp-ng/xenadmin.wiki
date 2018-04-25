@@ -17,11 +17,12 @@ Copy this python script "FcInfoScript" on each XCP-NG server as /etc/xapi.d/plug
 import subprocess
 import XenAPIPlugin
 
+
 def FcInfo(session, arg_dict):
-    name = arg_dict['CustomPrefix']
+    prefix = arg_dict['CustomPrefix']
     #wwn = subprocess.check_output("systool -c fc_host -A port_name", shell=True).strip()
     fc = subprocess.check_output("systool -c fc_host -v", shell=True).strip()
-    return "Custom prefix given as argument: " + CustomPrefix + " FcInfo: " + fc
+    return "Custom prefix given as argument: " + prefix + " FcInfo: " + fc
 
 def HostGUIDs(session, arg_dict):
     return repr(session.xenapi.host.get_all())
@@ -78,10 +79,19 @@ Put this python script "xentest.py" on any machine with python
 ```
 import sys
 import XenAPI
+import ssl
+
+#UNSECURE!
+#UNCOMMENT ONLY FOR TEST TO ALLOW UNTRUSTED CERTIFICATES CAUSING THE FOLLOWING ERROR:
+#ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:590)
+
+#ssl._create_default_https_context = ssl._create_unverified_context
+
 
 script_file_name = sys.argv[0]
-session_pw = sys.argv[1]
-session = XenAPI.Session('https://localhost')
+xenhost = sys.argv[1]
+session_pw = sys.argv[2]
+session = XenAPI.Session('https://' + xenhost)
 session.login_with_password('root', session_pw)
 hosts = session.xenapi.host.get_all()
 host = hosts[0]
@@ -99,5 +109,5 @@ pip install xenapi
 
 Then you should be able to call the script with:
 ```
-python xentest.py YOURXCPNGROOTPASSWORD
+python xentest.py YOURXCPNGSERVERIPorFQDN  YOURXCPNGROOTPASSWORD
 ```
