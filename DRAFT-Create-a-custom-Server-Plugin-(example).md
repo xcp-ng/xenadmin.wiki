@@ -99,10 +99,6 @@ session.slave_local_login_with_password('root', session_pw)
 
 hosts = session.xenapi.host.get_all()
 host = hosts[0]
-#host = (h for h in hosts if targethost.lower() in session.xenapi.host.get_address(h).lower())
-#host = (h for h in hosts if targethost.lower() in session.xenapi.host.get_address(h))
-#host_name = session.xenapi.host.get_name_label(hosts[0])
-#host_address = session.xenapi.host.get_address(hosts[0])
 
 host_name = session.xenapi.host.get_name_label(host)
 host_address = session.xenapi.host.get_address(host)
