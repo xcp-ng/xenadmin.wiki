@@ -81,25 +81,57 @@ import sys
 import XenAPI
 import ssl
 
-#UNSECURE!
-#UNCOMMENT ONLY FOR TEST TO ALLOW UNTRUSTED CERTIFICATES CAUSING THE FOLLOWING ERROR:
+#UNSECURE UNCOMMENT ONLY FOR TEST TO ALLOW UNTRUSTED CERTIFICATES CAUSING THE FOLLOWING ERROR:
 #ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:590)
 
-#ssl._create_default_https_context = ssl._create_unverified_context
+ssl._create_default_https_context = ssl._create_unverified_context
+
 
 
 script_file_name = sys.argv[0]
-xenhost = sys.argv[1]
+
+targethost = sys.argv[1]
 session_pw = sys.argv[2]
-session = XenAPI.Session('https://' + xenhost)
-session.login_with_password('root', session_pw)
+session = XenAPI.Session('https://' + targethost)
+
+#session.slave_local_login_with_password should usually only be used iif master failed or if intended
+session.slave_local_login_with_password('root', session_pw)
+
 hosts = session.xenapi.host.get_all()
 host = hosts[0]
-host_name = session.xenapi.host.get_name_label(hosts[0])
-print host_name
+#host = (h for h in hosts if targethost.lower() in session.xenapi.host.get_address(h).lower())
+#host = (h for h in hosts if targethost.lower() in session.xenapi.host.get_address(h))
+#host_name = session.xenapi.host.get_name_label(hosts[0])
+#host_address = session.xenapi.host.get_address(hosts[0])
 
-print session.xenapi.host.call_plugin(host, 'FcInfoScript', 'HostGUIDs', {'CustomPrefix' : 'My Hosts: '})
+host_name = session.xenapi.host.get_name_label(host)
+host_address = session.xenapi.host.get_address(host)
+
+print 'host name: ' + host_name + ' address: ' + host_address
+
 print session.xenapi.host.call_plugin(host, 'FcInfoScript', 'FcInfo', {'CustomPrefix' : 'FC Info: '})
+
+
+### Plugin working only with using Master
+
+#session.login_with_password is only allowed to the master! Will return error and IP of master if targeting a slave
+try:
+        session.login_with_password('root', session_pw)
+        print session.xenapi.host.call_plugin(host, 'FcInfoScript', 'HostGUIDs', {'CustomPrefix' : 'My Hosts: '})
+except XenAPI.Failure as e:
+        print 'catching XenAPI.Failure: '
+        for k,v in e._details_map().iteritems():
+            print(k, v)
+        #get master from error message
+        if len(e._details_map()) == 2:
+                xenmaster = e._details_map()['1']
+                session = XenAPI.Session('https://' + xenmaster)
+                session.login_with_password('root', session_pw)
+                print session.xenapi.host.call_plugin(host, 'FcInfoScript', 'HostGUIDs', {'CustomPrefix' : 'My Hosts: '})
+        else:
+                print 'error message was in wrong format'
+else:
+        print 'other error occured'
 ```
 
 install the xenapi with the command:
