@@ -1,7 +1,7 @@
 # General
 We all want XCP-ng Console running on Linux/Mono/Unix.
 
-# Problems
+# Problems (get it all compiling)
 
 ## Splash
 
@@ -85,6 +85,10 @@ Delete `XenAdmin\Dialogs\ConfirmVMDeleteDialog.cs` and subfiles from project, co
 **Solution**
 
 TBD
+
+
+
+
 
 
 
