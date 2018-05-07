@@ -5,7 +5,7 @@ We all want XCP-ng Console running on Linux/Mono/Unix. Here we are collecting pr
 # Considerations
 
 * WinForms is tightly integrated into XenAdmin
-* win32 calls are tightly  integrated into XenAdmin and Winforms
+* win32 calls are tightly integrated into XenAdmin (and WinForms)
 
 Possible ways:
 
@@ -16,7 +16,7 @@ Possible ways:
     * heavy workarounds/abstraction layers needed 
 * switch to GTK#
     * BIG effort!
-         * is a implementation from scratch
+         * is a reimplementation from scratch
          * is more like a hard fork
     * base code (communication, etc.) can remain the same as Citrix (r) XenCenter (r)
     * the cleaner crossplatform solution
