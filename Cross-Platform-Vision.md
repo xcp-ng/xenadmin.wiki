@@ -20,13 +20,53 @@ Unload project in Monodevelop
 
 Execute `find -name "*.png" | xargs -I{} pngcrush -ow -c 6 {}` in folder `XenAdmin\Images` and `Branding`
 
-## Controls/UpsellPage.Designer.cs not found
+## *.Designer.cs not found
 
-Because of case sensivity of linux this file is not found.
+Because of case sensivity of linux some ofthis files are not found.
 
 **Solution**
 
-Rename `Controls/UpsellPage.Designer.cs` to `Controls/UpsellPage.designer.cs`
+1. Replace all `designer.cs` with `Designer.cs` in `XenAdmin\XenAdmin.csproj`
+2. rename some files in `XenAdmin` folder:
+
+        mv ./SettingsPanels/CustomFieldsDisplayPage.designer.cs ./SettingsPanels/CustomFieldsDisplayPage.Designer.cs
+        mv ./Controls/SnapshotTreeView.designer.cs ./Controls/SnapshotTreeView.Designer.cs
+        mv ./Controls/UpsellPage.designer.cs ./Controls/UpsellPage.Designer.cs
+        mv ./Controls/CustomDataGraph/DataPlot.designer.cs ./Controls/CustomDataGraph/DataPlot.Designer.cs
+        mv ./Controls/CustomDataGraph/DataPlotNav.designer.cs ./Controls/CustomDataGraph/DataPlotNav.Designer.cs
+        mv ./Controls/CustomDataGraph/DataEventList.designer.cs /Controls/CustomDataGraph/DataEventList.Designer.cs
+        mv ./Controls/SpinnerIcon.designer.cs ./Controls/SpinnerIcon.Designer.cs
+        mv ./TabPages/SnapshotsPage.designer.cs ./TabPages/SnapshotsPage.Designer.cs
+        mv ./Wizards/NewSRWizard_Pages/Frontends/LVMoHBA.designer.cs ./Wizards/NewSRWizard_Pages/Frontends/LVMoHBA.Designer.cs
+        mv ./Wizards/RollingUpgradeWizard/RollingUpgradeUpgradePage.designer.cs ./Wizards/RollingUpgradeWizard/RollingUpgradeUpgradePage.Designer.cs
+        mv ./Wizards/XenWizardBase.designer.cs ./Wizards/XenWizardBase.Designer.cs
+        mv ./Wizards/HAWizard_Pages/AssignPriorities.designer.cs ./Wizards/HAWizard_Pages/AssignPriorities.Designer.cs
+        mv ./Wizards/PatchingWizard/PatchingWizard_AutomatedUpdatesPage.designer.cs ./Wizards/PatchingWizard/PatchingWizard_AutomatedUpdatesPage.Designer.cs
+        mv ./Wizards/PatchingWizard/PatchingWizard_PatchingPage.designer.cs ./Wizards/PatchingWizard/PatchingWizard_PatchingPage.Designer.cs
+        mv ./Dialogs/UpsellDialog.designer.cs ./Dialogs/UpsellDialog.Designer.cs
+        mv ./Dialogs/Wlb/WlbReportSubscriptionDialog.designer.cs ./Dialogs/Wlb/WlbReportSubscriptionDialog.Designer.cs
+        mv ./Dialogs/HealthCheck/HealthCheckSettingsDialog.designer.cs ./Dialogs/HealthCheck/HealthCheckSettingsDialog.Designer.cs
+        mv ./Dialogs/PvsPages/PvsCacheConfigurationPage.designer.cs ./Dialogs/PvsPages/PvsCacheConfigurationPage.Designer.cs
+        mv ./Dialogs/WarningDialogs/LVMoHBAWarningDialog.designer.cs ./Dialogs/WarningDialogs/LVMoHBAWarningDialog.Designer.cs
+        mv ./Dialogs/ConnectingToServerDialog.designer.cs ./Dialogs/ConnectingToServerDialog.Designer.cs
+        mv ./Controls/CustomDataGraph/DataEventList.designer.cs ./Controls/CustomDataGraph/DataEventList.Designer.cs
+        mv ./Controls/SummaryPanel/IsummaryPanelView.cs ./Controls/SummaryPanel/ISummaryPanelView.cs
+        mv ./Commands/ImPortCommand.cs ./Commands/ImportCommand.cs
+
+
+## Builderror, `copy` not found
+
+Remove PostBuildEvent from `XenAdmin/XenAdmin.csproj`
+
+      <PropertyGroup>
+        <PostBuildEvent Condition=" '$(Configuration)' == 'Release' ">mt.exe -nologo -manifest             "$(ProjectDir)$(ProjectName).manifest" -outputresource:"$(TargetDir)..\..\bin\$(Configuration)\$(TargetFileName)";#1</PostBuildEvent>
+      </PropertyGroup>
+      <PropertyGroup>
+        <PostBuildEvent>copy "$(ProjectDir)\ReportViewer\resource_report.rdlc" "$(TargetDir)"
+    
+    copy "$(ProjectDir)\..\packages\putty.exe" "$(TargetDir)"</PostBuildEvent>
+      </PropertyGroup>
+
 
 ## ListViewItemCount
 
