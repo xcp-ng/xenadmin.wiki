@@ -1,7 +1,27 @@
 # General
-We all want XCP-ng Console running on Linux/Mono/Unix.
 
-# Problems (get it all compiling)
+We all want XCP-ng Console running on Linux/Mono/Unix. Here we are collecting problems, solutions and ideas.
+
+# Considerations
+
+* WinForms is tightly integrated into XenAdmin
+* win32 calls are tightly  integrated into XenAdmin and Winforms
+
+Possible ways:
+
+* stick with WinForms
+    * no beautifull gui under mono
+    * reverse enginering/understanding of citrix's gui ideas, as there are no comments about it in the source
+         * many controls are custom drawn "by hand"
+    * heavy workarounds/abstraction layers needed 
+* switch to GTK#
+    * BIG effort!
+         * is a implementation from scratch
+         * is more like a hard fork
+    * base code (communication, etc.) can remain the same as Citrix (r) XenCenter (r)
+    * the cleaner crossplatform solution
+
+# First Hack (by borzel)
 
 ## Splash
 
@@ -82,9 +102,6 @@ Remove PostBuildEvent from `XenAdmin/XenAdmin.csproj`
 
 Delete `XenAdmin\Dialogs\ConfirmVMDeleteDialog.cs` and subfiles from project, comment referencing code
 
-**Solution**
-
-TBD
 
 # Problems 2 (get it starting)
 
