@@ -86,8 +86,16 @@ Delete `XenAdmin\Dialogs\ConfirmVMDeleteDialog.cs` and subfiles from project, co
 
 TBD
 
+# Problems 2 (get it starting)
 
-
+* FormFontFixer
+* uxtheme IsAppThemed()
+* ConnectPipe()
+* Drawing.cs / QuickDraw()
+* RegisterApplicationRestart(null, 0);
+* Win32.cs / GetGuiRessources
+* Win32.cs / SetLastError()
+* win32.cs / GetScrollInfo()
 
 
 
