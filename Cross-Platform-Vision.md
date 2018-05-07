@@ -20,6 +20,13 @@ Unload project in Monodevelop
 
 Execute `find -name "*.png" | xargs -I{} pngcrush -ow -c 6 {}` in folder `XenAdmin\Images` and `Branding`
 
+## Controls/UpsellPage.Designer.cs not found
+
+Because of case sensivity of linux this file is not found.
+
+**Solution**
+
+Rename `Controls/UpsellPage.Designer.cs` to `Controls/UpsellPage.designer.cs`
 
 ## ListViewItemCount
 
