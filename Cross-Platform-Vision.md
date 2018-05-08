@@ -114,6 +114,16 @@ Delete `XenAdmin\Dialogs\ConfirmVMDeleteDialog.cs` and subfiles from project, co
 * Win32.cs / SetLastError()
 * win32.cs / GetScrollInfo()
 
+**Solution**
 
+To get it started, one of the core issues is native calls which area spread out
+through the program. A simple grep reveals DllImport appearing in 15 files. I suggest
+that an abstract class be created with abstract implementations of the various
+native calls (call it NativeCall). Then subclass it with NativeCallWin and override
+methods with the DllImport implementations. Also subclass it with NativeCallLinux (and
+NativeCallOSX) with all method stubs basically doing nothing (at fist). The methods
+that are the most crucial can be implemented first while the rest remain dummy methods
+until someone has the time to attend to them. A static getInstance() method in NativeCall
+initialises the correct instance during the first access by checking the underlying OS.
 
 
