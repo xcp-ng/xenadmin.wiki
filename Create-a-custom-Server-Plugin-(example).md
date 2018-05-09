@@ -137,5 +137,5 @@ pip install xenapi
 
 Then you should be able to call the script with:
 ```
-python xentest.py YOURXCPNGSERVERIPorFQDN  YOURXCPNGROOTPASSWORD
+python xentest.py YOURXCPNGSERVERIPorFQDN YOURXCPNGROOTPASSWORD
 ```
