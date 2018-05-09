@@ -151,7 +151,7 @@ Not realy needed, just for logging.
 TBD
 
 
-## Solution for native call abstraction
+## Solution for native call abstraction (by @johnbester)
 https://github.com/xcp-ng/xenadmin/issues/40
 
 To get it started, one of the core issues is native calls which area spread out
