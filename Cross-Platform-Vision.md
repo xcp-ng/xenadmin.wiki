@@ -13,7 +13,8 @@ Possible ways:
     * no beautifull gui under mono
     * reverse enginering/understanding of citrix's gui ideas, as there are no comments about it in the source
          * many controls are custom drawn "by hand"
-    * heavy workarounds/abstraction layers needed 
+    * heavy workarounds/abstraction layers needed
+         * http://www.mono-project.com/docs/gui/winforms
 * switch to GTK#
     * BIG effort!
          * is a reimplementation from scratch
