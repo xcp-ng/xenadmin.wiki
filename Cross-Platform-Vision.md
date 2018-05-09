@@ -126,10 +126,14 @@ just comment out
 
 seems just to be for remotecontrolling in tests
 
+## WebBrowser
+https://github.com/xcp-ng/xenadmin/issues/39
 
 ## Drawing.cs / QuickDraw()
 https://github.com/xcp-ng/xenadmin/issues/42
 
+## Clip.cs
+https://github.com/xcp-ng/xenadmin/issues/41
 
 ## RegisterApplicationRestart(null, 0);
 
