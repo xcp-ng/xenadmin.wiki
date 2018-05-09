@@ -114,9 +114,13 @@ Delete `XenAdmin\Dialogs\ConfirmVMDeleteDialog.cs` and subfiles from project, co
 
 # Problems 2 (get it starting)
 
-* FormFontFixer
-* uxtheme IsAppThemed()
+## FormFontFixer
+`Program.cs-> SetDefaultFonts()`
 
+Just comment all out and add `SetDefaultFonts(DefaultFont);` at the bottom.
+
+## uxtheme IsAppThemed()
+just comment out
 
 ## ConnectPipe()
 
