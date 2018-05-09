@@ -2,6 +2,7 @@
 
 We all want XCP-ng Console running on Linux/Mono/Unix. Here we are collecting problems, solutions and ideas.
 
+
 # Considerations
 
 * WinForms is tightly integrated into XenAdmin
@@ -15,6 +16,7 @@ Possible ways:
          * many controls are custom drawn "by hand"
     * heavy workarounds/abstraction layers needed
          * http://www.mono-project.com/docs/gui/winforms
+    * some native calls can be avoided by different implementation of higer level XenAdmin code
 * switch to GTK#
     * BIG effort!
          * is a reimplementation from scratch
@@ -22,9 +24,11 @@ Possible ways:
     * base code (communication, etc.) can remain the same as Citrix (r) XenCenter (r)
     * the cleaner crossplatform solution
 
+
 # First Hack (by borzel)
 
 https://github.com/borzel/xenadmin/tree/linux-7.4
+
 
 ## Splash
 
@@ -34,6 +38,7 @@ Not compiling
 
 Unload project in Monodevelop
 
+
 ## PNG graphics / ResxFileGenerator
 
 * ResxFileGenerator throws errors like `libpng warning: iCCP: known incorrect sRGB profile`
@@ -42,6 +47,7 @@ Unload project in Monodevelop
 **Workaround**
 
 Execute `find -name "*.png" | xargs -I{} pngcrush -ow -c 6 {}` in folder `XenAdmin\Images` and `Branding`
+
 
 ## *.Designer.cs not found
 
@@ -110,14 +116,34 @@ Delete `XenAdmin\Dialogs\ConfirmVMDeleteDialog.cs` and subfiles from project, co
 
 * FormFontFixer
 * uxtheme IsAppThemed()
-* ConnectPipe()
-* Drawing.cs / QuickDraw()
-* RegisterApplicationRestart(null, 0);
-* Win32.cs / GetGuiRessources
-* Win32.cs / SetLastError()
-* win32.cs / GetScrollInfo()
 
-**Solution**
+
+## ConnectPipe()
+
+seems just to be for remotecontrolling in tests
+
+
+## Drawing.cs / QuickDraw()
+https://github.com/xcp-ng/xenadmin/issues/42
+
+
+## RegisterApplicationRestart(null, 0);
+
+
+## Win32.cs / GetGuiRessources
+
+Not realy needed, just for logging.
+
+
+## Win32.cs / SetLastError()
+
+
+## win32.cs / GetScrollInfo()
+
+TBD
+
+
+## Solution for native call abstraction
 
 To get it started, one of the core issues is native calls which area spread out
 through the program. A simple grep reveals DllImport appearing in 15 files. I suggest
