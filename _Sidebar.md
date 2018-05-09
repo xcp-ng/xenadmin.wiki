@@ -10,4 +10,4 @@
 * [[Citrix® XenServer® Release Codenames]]
 
 ### How-To
-* [[DRAFT Create a custom Server Plugin (example)]]
+* [[Create a custom Server Plugin (example)]]
