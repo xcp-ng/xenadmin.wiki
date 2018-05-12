@@ -17,6 +17,7 @@ Possible ways:
     * heavy workarounds/abstraction layers needed
          * http://www.mono-project.com/docs/gui/winforms
     * some native calls can be avoided by different implementation of higer level XenAdmin code
+    * is the fastes way to get a linux/mono client running
 * switch to GTK#
     * BIG effort!
          * is a reimplementation from scratch
@@ -149,6 +150,12 @@ Not realy needed, just for logging.
 ## win32.cs / GetScrollInfo()
 
 TBD
+
+## VNC
+* avoid call loop on activate (XenAdmin/ConsoleView/XSVNCScreen.cs -> CaptureKeyboardAndMouse())
+* avoid native calls for painting and cursor creation
+* time keeping and meassurement with DateTime.Now instead of native calls
+* mouse and keyboard interception without native calls (XenCenterVNC/KeyMap.cs)
 
 
 ## Solution for native call abstraction (by @johnbester)
