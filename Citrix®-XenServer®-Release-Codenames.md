@@ -6,7 +6,7 @@ so it may be:
 
 `Version` - `Code Name` (`Release Date`)
 * ? - Kolkata
-* 7.4(?)- Jura (27.02.2018)
+* 7.4 - Jura (27.02.2018)
 * 7.3 - Inverness (13.12.2017)
 * (?)- Honolulu
 * 7.2 - Falcon (25.05.2017)
