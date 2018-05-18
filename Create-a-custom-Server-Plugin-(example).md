@@ -1,7 +1,5 @@
 # Server Plugin example
 
-**!!! Work in progress! I have rewritten the scripts here without testing, so there might still be errors in this that I (or anybody else) can fix later !!!**
-
 This example python script will have two functions and will use a specified argument that can be submitted from the client.
 
 
