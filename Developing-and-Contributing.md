@@ -8,5 +8,5 @@ Important Branches
 
 * upstream - copy of xenserver/xenadmin `master`
 * master - latest development
-* feature-XXX - one feature branch per issue
-* release-<version> - release preparation
+* feature-\<short description\> - one feature branch per issue
+* release-\<version number\> - release preparation
