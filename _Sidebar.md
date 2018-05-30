@@ -3,7 +3,7 @@
 * [[Compatibility]]
 
 ### For developers
-* [[Developing and Contributing]]
+* [[Developing]]
 * [[Building]]
 * [[Cross-Platform Vision]]
 * [[Play around without Server (Demomode)]]
