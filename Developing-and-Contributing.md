@@ -1,3 +1,7 @@
+Nightly Builds
+==============
+https://builds.schulzalex.de/xcp-ng
+
 Contributing
 ============
 
