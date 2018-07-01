@@ -157,6 +157,13 @@ TBD
 * time keeping and meassurement with DateTime.Now instead of native calls
 * mouse and keyboard interception without native calls (XenCenterVNC/KeyMap.cs)
 
+## Padding in dataGridViewCellStyle prevents painting Text on General Tab
+
+/home/alex/Dokumente/Entwicklung/xenadmin/borzel-xenadmin/XenAdmin/Controls/PDSection.Designer.cs:122
+
+     dataGridViewCellStyle4.Padding = new System.Windows.Forms.Padding(5);
+     this.dataGridViewEx1.RowsDefaultCellStyle = dataGridViewCellStyle4;
+
 
 ## Solution for native call abstraction (by @johnbester)
 https://github.com/xcp-ng/xenadmin/issues/40
@@ -171,4 +178,5 @@ that are the most crucial can be implemented first while the rest remain dummy m
 until someone has the time to attend to them. A static getInstance() method in NativeCall
 initialises the correct instance during the first access by checking the underlying OS.
 
-
+Borzel (01.07.2018)
+This will not work, because there are no easy replacements in Unix... best is to solve all this in C# directly.
