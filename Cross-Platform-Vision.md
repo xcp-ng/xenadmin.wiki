@@ -29,6 +29,7 @@ Possible ways:
 # First Hack (by borzel)
 
 https://github.com/borzel/xenadmin/tree/linux-7.4
+### You need latest mono to run it !!
 
 
 ## Splash
