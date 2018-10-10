@@ -14,3 +14,9 @@ Important Branches
 * master - latest development
 * feature-\<short description\> - one feature branch per issue
 * release-\<version number\> - release preparation
+
+Upstream branches
+=================
+
+* upstream-7.6 - https://github.com/xenserver/xenadmin/tree/release/lima/master
+* release-7.5 - https://github.com/xenserver/xenadmin/tree/release/kolkata/master
