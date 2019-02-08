@@ -181,3 +181,9 @@ initialises the correct instance during the first access by checking the underly
 
 Borzel (01.07.2018)
 This will not work, because there are no easy replacements in Unix... best is to solve all this in C# directly.
+
+BlackCentipede (02.08.2018)
+I've tried the gdiplus library as explained here: https://www.mono-project.com/docs/gui/drawing/
+The problem is, it doesn't include the API required for DC such as 'CreateCompatibleDC' API and the current implementation for GDI in Mono doesn't support image scaling for drawing. So the best option I can think of at this time is that we create a surface that can be rendered onto with Cairo or any existing renderer library.
+
+So ultimately, we need to use GDI to the very minimum.
