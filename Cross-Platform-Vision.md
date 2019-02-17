@@ -76,7 +76,7 @@ Possible ways:
 
 * Mono bug: https://bugzilla.xamarin.com/show_bug.cgi?id=40237
 * Solution: https://referencesource.microsoft.com/#System.Windows.Forms/winforms/Managed/System/WinForms/ListViewGroup.cs,151
-* Solved here: https://github.com/borzel/mono/commit/bf34919eaea0419be65f547d1b6bfd520688b8bd
+* TODO: fix in mono an PR against upstream
 
 **Workaround**
 
