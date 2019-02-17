@@ -46,21 +46,30 @@ Possible ways:
 
 ### Splash
 
-Not compiling
+* Not compiling
+* Unload project in Monodevelop
 
-**Workaround**
+### xcp-ng-installer
 
-Unload project in Monodevelop
+* Not compiling
+* Unload project in Monodevelop
 
+### System.Configuration not found
+
+* source file was included with wrong case: `System.configuration` instead of `System.Configuration`
+* solved like this: https://github.com/xcp-ng/xenadmin/commit/f6f56d4713958a4804505f76032b087d2fa2b054
+    * XenOvfTransport.csproj
+    * XenServerHealthCheck.csproj
+    * XenAdmin.csproj
 
 ### PNG graphics / ResxFileGenerator
 
 * ResxFileGenerator throws errors like `libpng warning: iCCP: known incorrect sRGB profile`
 * some `*.ressources` files under `obj/Debug` are empty (0 byte)
 
-**Workaround**
+Workaround
 
-Execute `find -name "*.png" | xargs -I{} pngcrush -ow -c 6 {}` in folder `XenAdmin\Images` and `Branding`
+* Execute `find -name "*.png" | xargs -I{} pngcrush -ow -c 6 {}` in folder `XenAdmin\Images` and `Branding`
 
 
 ### *.Designer.cs not found
