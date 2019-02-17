@@ -38,9 +38,13 @@ Possible ways:
 
 ## Build environment
 
-#### Compile special mono
+* Ubuntu 18.10
+* Monodevelop 7.7 (build 1869) -> https://www.monodevelop.com/download/
+
+#### Special Mono Build (sides by side with the installed mono)
 * Source: https://github.com/borzel/mono
 * Instructions: https://www.mono-project.com/docs/compiling-mono/linux/
+* `PREFIX=/opt/mono` (depends on you)
 
 ## Worklog
 
