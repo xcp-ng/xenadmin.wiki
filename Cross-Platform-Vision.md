@@ -26,13 +26,25 @@ Possible ways:
     * the cleaner crossplatform solution
 
 
-# First Hack (by borzel)
+# First Hack
+* (by borzel) 
+* based on XCP-ng Center 7.4
+* Source: https://github.com/borzel/xenadmin/tree/linux-7.4
 
-https://github.com/borzel/xenadmin/tree/linux-7.4
-### You need latest mono to run it !!
-https://www.mono-project.com/download/preview/#download-lin
+# Second Hack
+* (by borzel)
+* based on XCP-ng Center master (pre-8.0)
+* Source: https://github.com/xcp-ng/xenadmin/tree/master-linux-dev-borzel
 
-## Splash
+## Build environment
+
+#### Compile special mono
+* Source: https://github.com/borzel/mono
+* Instructions: https://www.mono-project.com/docs/compiling-mono/linux/
+
+## Worklog
+
+### Splash
 
 Not compiling
 
@@ -41,7 +53,7 @@ Not compiling
 Unload project in Monodevelop
 
 
-## PNG graphics / ResxFileGenerator
+### PNG graphics / ResxFileGenerator
 
 * ResxFileGenerator throws errors like `libpng warning: iCCP: known incorrect sRGB profile`
 * some `*.ressources` files under `obj/Debug` are empty (0 byte)
@@ -51,7 +63,7 @@ Unload project in Monodevelop
 Execute `find -name "*.png" | xargs -I{} pngcrush -ow -c 6 {}` in folder `XenAdmin\Images` and `Branding`
 
 
-## *.Designer.cs not found
+### *.Designer.cs not found
 
 Because of case sensivity of linux some ofthis files are not found.
 
@@ -85,7 +97,7 @@ Because of case sensivity of linux some ofthis files are not found.
         mv ./Commands/ImPortCommand.cs ./Commands/ImportCommand.cs
 
 
-## Builderror, `copy` not found
+### Builderror, `copy` not found
 
 Remove PostBuildEvent from `XenAdmin/XenAdmin.csproj`
 
@@ -99,7 +111,7 @@ Remove PostBuildEvent from `XenAdmin/XenAdmin.csproj`
       </PropertyGroup>
 
 
-## ListViewItemCount
+### ListViewItemCount
 
     Tool /usr/lib/mono/4.5/resgen.exe execution started with arguments: /useSourcePath /compile
     "Dialogs/ConfirmVMDeleteDialog.resx,obj/Debug/XenAdmin.Dialogs.ConfirmVMDeleteDialog.resources" 
@@ -114,57 +126,58 @@ Remove PostBuildEvent from `XenAdmin/XenAdmin.csproj`
 Delete `XenAdmin\Dialogs\ConfirmVMDeleteDialog.cs` and subfiles from project, comment referencing code
 
 
-# Problems 2 (get it starting)
+## Problems 2 (get it starting)
 
-## FormFontFixer
+### FormFontFixer
 `Program.cs-> SetDefaultFonts()`
 
 Just comment all out and add `SetDefaultFonts(DefaultFont);` at the bottom.
 
-## uxtheme IsAppThemed()
+### uxtheme IsAppThemed()
 just comment out
 
-## ConnectPipe()
+### ConnectPipe()
 
 seems just to be for remotecontrolling in tests
 
-## WebBrowser
+### WebBrowser
 https://github.com/xcp-ng/xenadmin/issues/39
 
-## Drawing.cs / QuickDraw()
+### Drawing.cs / QuickDraw()
 https://github.com/xcp-ng/xenadmin/issues/42
 
-## Clip.cs
+### Clip.cs
 https://github.com/xcp-ng/xenadmin/issues/41
 
-## RegisterApplicationRestart(null, 0);
+### RegisterApplicationRestart(null, 0);
 
 
-## Win32.cs / GetGuiRessources
+### Win32.cs / GetGuiRessources
 
 Not realy needed, just for logging.
 
 
-## Win32.cs / SetLastError()
+### Win32.cs / SetLastError()
 
 
-## win32.cs / GetScrollInfo()
+### win32.cs / GetScrollInfo()
 
 TBD
 
-## VNC
+### VNC
 * avoid call loop on activate (XenAdmin/ConsoleView/XSVNCScreen.cs -> CaptureKeyboardAndMouse())
 * avoid native calls for painting and cursor creation
 * time keeping and meassurement with DateTime.Now instead of native calls
 * mouse and keyboard interception without native calls (XenCenterVNC/KeyMap.cs)
 
-## Padding in dataGridViewCellStyle prevents painting Text on General Tab
+### Padding in dataGridViewCellStyle prevents painting Text on General Tab
 
 /home/alex/Dokumente/Entwicklung/xenadmin/borzel-xenadmin/XenAdmin/Controls/PDSection.Designer.cs:122
 
      dataGridViewCellStyle4.Padding = new System.Windows.Forms.Padding(5);
      this.dataGridViewEx1.RowsDefaultCellStyle = dataGridViewCellStyle4;
 
+# Other Ideas/Comments
 
 ## Solution for native call abstraction (by @johnbester)
 https://github.com/xcp-ng/xenadmin/issues/40
