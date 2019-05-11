@@ -14,6 +14,6 @@ Important Branches
 Upstream branches XCP-ng -> XenServer
 ======================================
 * upstream - [master](https://github.com/xenserver/xenadmin)
-* [upstream-8.0](https://github.com/xenserver/xenadmin/tree/release/naples/master)
+* [upstream-8.0](https://github.com/xcp-ng/xenadmin/tree/upstream-8.0) - [release/naples/master](https://github.com/xenserver/xenadmin/tree/release/naples/master)
 * [upstream-7.6](https://github.com/xcp-ng/xenadmin/tree/upstream-7.6) - [release/lima/master](https://github.com/xenserver/xenadmin/tree/release/lima/master)
 * [release-7.5](https://github.com/xcp-ng/xenadmin/tree/release-7.5) - [release/kolkata/master](https://github.com/xenserver/xenadmin/tree/release/kolkata/master)
