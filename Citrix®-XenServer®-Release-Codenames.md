@@ -1,6 +1,4 @@
-* https://www.thomas-krenn.com/de/wiki/Citrix_XenServer
-* https://xenserver.org/partners/11-product.html
-* https://www.citrix.com/support/product-lifecycle/product-matrix.html
+* XenModel\XenAPI\ApiVersion.cs
 
 so it may be:
 
