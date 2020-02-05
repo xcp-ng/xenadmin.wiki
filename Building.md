@@ -4,7 +4,7 @@ You need:
 
 * Source of this repository
 * Source of [dotnet-packages](https://github.com/xcp-ng/dotnet-packages)
-* [Visual Studio Community 2017](https://www.visualstudio.com/de/downloads/)
+* [Visual Studio Community 2017](https://www.visualstudio.com/downloads/)
 * [Microsoft Build Tools 2013 (v12)](https://www.microsoft.com/en-us/download/details.aspx?id=40760)
 * [Microsoft Build Tools 2015 (v14)](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
 * [Cygwin](https://www.cygwin.com/) (with additional packages: unzip, patch)
