@@ -1,3 +1,8 @@
+# Attention
+There is a issue in XCPng Center 20.03.00.29 displaing CITRIX updates for XCP-ng Servers - DO NOT UPDATE
+
+More info: https://xcp-ng.org/forum/topic/2768/warning-xcp-ng-center-shows-wrong-updates-for-xcp-ng-servers-do-not-update
+
 # Welcome to the XCP-ng Center wiki
 
 Please feel free to add your knowledge in the appropriate places!
