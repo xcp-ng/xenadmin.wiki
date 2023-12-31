@@ -11,8 +11,11 @@ Please feel free to add your knowledge in the appropriate places!
 
 Please find our [Downloads here](https://github.com/xcp-ng/xenadmin/releases)
 
-# Our goals
+# Our goal(s)
 
 * Be the basic tool for XCP-ng configuration and use
+
+# Goals before December 2023
+ (https://github.com/xenserver/xenadmin was archived in December 2023)
 * Keep in sync with Citrix (R) XenCenter (R) https://github.com/xenserver/xenadmin
 * Fix bugs and contribute back to Citrix (R) XenCenter (R) https://github.com/xenserver/xenadmin
